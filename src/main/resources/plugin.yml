@@ -1,0 +1,20 @@
+name: KoloFortuny
+version: 1.0.0
+main: pl.kolofortuny.KoloPlugin
+api-version: '1.21'
+description: Koło Fortuny w 3D z panelem administracyjnym i bonami
+commands:
+  kolo:
+    description: Koło Fortuny
+    aliases: [kf]
+    usage: /kolo <admin|bon|reload>
+permissions:
+  kolo.admin:
+    description: Panel administracyjny, bony, edycja dropu (Shift + PPM)
+    default: op
+  kolo.use:
+    description: Korzystanie z koła
+    default: true
+  kolo.bypass:
+    description: Przechodzenie przez koło (brak odbijania)
+    default: false

@@ -1,0 +1,35 @@
+# ============================================================
+#  KoloFortuny - konfiguracja
+# ============================================================
+wheel:
+  require-voucher: true         # czy kręcenie wymaga Bonu w ręku
+  spin-ticks: 140               # długość kręcenia (20 ticków = 1 s)
+  broadcast-below-percent: 10.0 # wygrana o szansie <= tej wartości jest ogłaszana wszystkim
+  item-flip: false              # jeśli itemy na kole są lustrzane / widać je od tyłu - ustaw true
+  title:
+    - "<gradient:#ffd700:#ff8c00><bold>✦ KOŁO FORTUNY ✦</bold></gradient>"
+    - "<gray>Kliknij z <yellow>Bonem</yellow> w ręku"
+
+# Odbijanie graczy od koła (nie da się przez nie przejść)
+repel:
+  enabled: true
+  distance: 0.25                # odległość (w blokach) od krawędzi, przy której gracz jest odbijany
+
+# Automatyczne wysyłanie paczki tekstur przy wejściu (wymaga hostingu pliku .zip)
+resource-pack:
+  url: ""
+  sha1: ""
+  required: false
+
+messages:
+  busy: "<red>Koło właśnie się kręci — poczekaj chwilę!"
+  empty-wheel: "<red>To koło nie ma jeszcze nagród. <gray>(Shift + PPM, aby je ustawić)"
+  need-voucher: "<red>Potrzebujesz <gold>Bonu na Koło Fortuny</gold>! <gray>Weź go do ręki i kliknij koło PPM."
+  won-title: "<gradient:#ffd700:#ff8c00><bold>WYGRANA!</bold></gradient>"
+  broadcast-pre: "<gold>★ <yellow>{player}</yellow> <gray>wylosował(a) w Kole Fortuny: "
+  broadcast-post: " <dark_gray>(<gold>{chance}%</gold><dark_gray>)"
+  bon-given: "<green>Dałeś <yellow>{amount}</yellow> x bon graczowi <yellow>{player}</yellow>."
+  bon-received: "<green>Otrzymałeś <yellow>{amount}</yellow> x <gold>Bon na Koło Fortuny</gold>!"
+  no-perm: "<red>Nie masz uprawnień."
+  unknown-player: "<red>Nie znaleziono gracza."
+  reloaded: "<green>Przeładowano konfigurację i koła."
